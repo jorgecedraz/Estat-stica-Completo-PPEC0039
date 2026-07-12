@@ -10,6 +10,5 @@ about:
     - icon: github
       text: Github          
       url: https://github.com/jorgecedraz           
-image: 
 
 ---

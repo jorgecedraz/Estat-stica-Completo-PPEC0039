@@ -1,0 +1,38 @@
+{
+  "about.qmd": {
+    "about.html": "789a046c"
+  },
+  "index.qmd": {
+    "index.html": "24c28d81"
+  },
+  "lista_disciplina.qmd": {
+    "lista_disciplina.html": "d27bdd38"
+  },
+  "Trabalhos_github/AULA1_Amostragem.ipynb": {
+    "AULA1_Amostragem.html": "02f951f3"
+  },
+  "Trabalhos_github/AULA2_Distribuicao_de_Probabilidade.ipynb": {
+    "AULA2_Distribuicao_de_Probabilidade.html": "2536a20f"
+  },
+  "Trabalhos_github/AULA3_Estimação_de_parâmetros.ipynb": {
+    "AULA3_Estimação_de_parâmetros.html": "06234ba2"
+  },
+  "Trabalhos_github/AULA4_Teste_de_Hipótese.ipynb": {
+    "AULA4_Teste_de_Hipótese.html": "125b3385"
+  },
+  "Trabalhos_github/AULA5_Teste_Normalidade_Homocedasticidade.ipynb": {
+    "AULA5_Teste_Normalidade_Homocedasticidade.html": "8d643fe3"
+  },
+  "Trabalhos_github/AULA6_Regressão_Linear.ipynb": {
+    "AULA6_Regressão_Linear.html": "941ebbd6"
+  },
+  "Trabalhos_github/AULA7_ANOVA.ipynb": {
+    "AULA7_ANOVA.html": "6d6c010a"
+  },
+  "Trabalhos_github/AULA8_Princípio_básico_experimentação.ipynb": {
+    "AULA8_Princípio_básico_experimentação.html": "8f91758f"
+  },
+  "Trabalhos_github/AULA9_Análise_de_Experimentos.ipynb": {
+    "AULA9_Análise_de_Experimentos.html": "72430a56"
+  }
+}

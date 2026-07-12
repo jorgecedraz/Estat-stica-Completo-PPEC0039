@@ -1,21 +1,25 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "Estatistica"
+  title: "PPEC0039 - QUARTO JORGE CEDRAZ"
   navbar:
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: Home  
+      - href: lista_disciplina.qmd
+        text: PPEC0039
+      - href: about.qmd
+        text: Sobre
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
+    theme: cosmo
     toc: true
+    toc-depth: 2        
+    code-fold: true
+    code-summary: "Mostrar codigo"
 
-
-
+execute:
+  freeze: true
