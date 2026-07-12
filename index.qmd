@@ -1,0 +1,15 @@
+---
+title: "Mestrando em Engenharia Civil"
+description: "Sou mestrando em Engenharia Civil com foco em Materiais da construção civil"
+about:
+  template: trestles
+  links:
+    - icon: linkedin    
+      text: LinkedIn
+      url: https://www.linkedin.com/in/jorgecedraz/?skipRedirect=true
+    - icon: github
+      text: Github          
+      url: https://github.com/jorgecedraz           
+image: 
+
+---

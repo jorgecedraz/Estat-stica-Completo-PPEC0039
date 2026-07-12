@@ -1,0 +1,6 @@
+---
+title: "PPEC0039 - Estatística e Planejamento de Experimentos"
+listing:    
+    contents: 
+     - "trabalhos_github/*.ipynb"
+    type: grid  
